@@ -1,3 +1,5 @@
+ 28841_shumbusho_benjamin B_finalproject
+
 ## PHASE VII – Advanced Programming, Triggers & Auditing
 
 Phase VII focuses on enforcing advanced business rules using database triggers, implementing auditing mechanisms to track user activities, and preventing unauthorized or invalid data manipulation operations automatically.
