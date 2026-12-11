@@ -1,3 +1,6 @@
+
+ 28841_shumbusho_benjamin B_finalproject
+ 
 ## 📌 Phase IV: Database Creation & Configuration
 
 This phase focuses on setting up the complete Oracle database environment required for the Smart Car Inventory System. In this phase, a dedicated pluggable database (PDB) is created, custom tablespaces for data, indexes, and temporary operations are configured with autoextend settings, and memory parameters such as SGA and PGA are documented. The archive log status is checked and recorded, and finally, a project-specific user is created and granted the necessary privileges to own and manage all future database objects.
