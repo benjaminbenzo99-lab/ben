@@ -1,3 +1,5 @@
+ 28841_shumbusho_benjamin B_finalproject
+
 ## 📌 Phase III: Logical Database Design
 
 This phase focuses on designing a fully normalized logical data model to support car inventory management, inspections, fault detection, repairs, and status tracking. The design ensures data integrity, scalability, and readiness for PL/SQL automation and Business Intelligence.
